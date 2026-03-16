@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940790548759",
+    "project_id": "pintrestclone-65e4b",
+    "storage_bucket": "pintrestclone-65e4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940790548759:android:a6edeefc90e0c95477cf52",
+        "android_client_info": {
+          "package_name": "com.nandani.pinit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeawpDMdGvE9dOBqPP58jy7O5SK2GAumU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

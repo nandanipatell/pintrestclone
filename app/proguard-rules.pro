@@ -1,0 +1,3 @@
+-keep class com.yourname.pinit.models.** { *; }
+-keep class com.google.firebase.** { *; }
+-dontwarn com.google.firebase.**

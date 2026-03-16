@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069879483958",
+    "project_id": "pintrestclone-12c79",
+    "storage_bucket": "pintrestclone-12c79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069879483958:android:09ea32116e7aa8ce3d8297",
+        "android_client_info": {
+          "package_name": "com.pinterestclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPq2x57Jv5b6IKlh8ZTbIDiztvl8jhGPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

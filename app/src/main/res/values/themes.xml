@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PinIt" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/pinterest_red</item>
+        <item name="colorPrimaryVariant">@color/pinterest_red_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="colorSecondary">@color/pinterest_red</item>
+        <item name="colorOnSecondary">@color/text_white</item>
+        <item name="colorSurface">@color/bg_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/bg_white</item>
+        <item name="android:statusBarColor">@color/bg_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bg_white</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="materialButtonStyle">@style/PinIt.Button</item>
+        <item name="bottomNavigationStyle">@style/PinIt.BottomNav</item>
+    </style>
+
+    <!-- Splash - full red -->
+    <style name="Theme.PinIt.Splash" parent="Theme.PinIt">
+        <item name="android:windowBackground">@color/pinterest_red</item>
+        <item name="android:statusBarColor">@color/pinterest_red</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/pinterest_red</item>
+    </style>
+
+    <!-- Red primary button -->
+    <style name="PinIt.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/pinterest_red</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Gray outline button -->
+    <style name="PinIt.Button.Gray" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="backgroundTint">@color/bg_gray</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Bottom Nav -->
+    <style name="PinIt.BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/bg_white</item>
+        <item name="itemIconTint">@color/nav_item_selector</item>
+        <item name="itemTextColor">@color/nav_item_selector</item>
+        <item name="labelVisibilityMode">unlabeled</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <!-- TextInputLayout - Pinterest style (clean outlined) -->
+    <style name="PinIt.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/border_gray</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="android:paddingTop">4dp</item>
+    </style>
+
+    <!-- Chip style -->
+    <style name="PinIt.Chip" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipBackgroundColor">@color/chip_selector</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/border_gray</item>
+    </style>
+
+    <!-- FAB -->
+    <style name="PinIt.FAB" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/pinterest_red</item>
+        <item name="tint">@color/text_white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="PinIt.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@color/bg_white</item>
+    </style>
+
+</resources>
